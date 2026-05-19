@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /public/
+Allow: /data/
+Disallow: /admin/
+Disallow: /backend/
+
+# Cambia TU_DOMINIO.com por tu dominio real antes de publicar
+Sitemap: https://TU_DOMINIO.com/sitemap.xml
